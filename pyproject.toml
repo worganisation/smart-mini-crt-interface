@@ -125,8 +125,11 @@ version_toml = ["pyproject.toml:tool.poetry.version"]
 version_variables = ["smart_mini_crt_interface/__init__.py:__version__"]
 commit_message = "chore(release): {version}"
 build_command = ""
-major_on_zero = false
+major_on_zero = true
 allow_zero_version = true
+
+[tool.semantic_release.changelog.default_templates]
+mask_initial_release = false
 
 [tool.semantic_release.branches.main]
 match = "main"
