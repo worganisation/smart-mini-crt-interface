@@ -16,14 +16,14 @@ LOGGER = get_streaming_logger(__name__)
 
 try:
     # pylint: disable=unused-import
-    from tkinter import CENTER, Canvas, Label, Tk
+    from tkinter import Canvas, Label, Tk
     from tkinter.font import Font
 
     from PIL.ImageTk import PhotoImage
 except ImportError as exc:
     LOGGER.warning(
-        "Unable to import TK/PIL dependencies, using mocks instead: %s",
-        repr(exc),
+        "Unable to import TK/PIL dependencies, using mocks instead: %r",
+        exc,
     )
     from unittest.mock import MagicMock
 
@@ -42,7 +42,8 @@ except ImportError as exc:
     Font = MagicMock()  # type: ignore[misc]
     ImageTk = MagicMock()
 
-    CENTER = "center"
+
+CENTER: Literal["center"] = "center"
 
 _DEFAULT = object()
 
@@ -99,7 +100,7 @@ class CrtTv:
 
     def __init__(self) -> None:
         self._root = Tk()
-        self._root.attributes("-fullscreen", True)  # noqa: FBT003
+        self._root.attributes("-fullscreen", True)  # ruff: ignore[boolean-positional-value-in-call]
         self._root.configure(bg=self.BG_COLOR, cursor="none")
 
         crt_font = Font(family="Courier New", size=int(0.05 * self.screen_height))
@@ -160,8 +161,8 @@ class CrtTv:
         self._artwork_photoimage: PhotoImage
 
         for widget_name in ("artwork", "media_title", "media_artist"):
-            self.widgets[widget_name].place(  # type: ignore[literal-required]
-                **self.coords[widget_name],  # type: ignore[literal-required]
+            self.widgets[widget_name].place(
+                **self.coords[widget_name],
             )
 
     def hscroll_label(self, k: Literal["media_artist", "media_title"]) -> None:
@@ -195,7 +196,7 @@ class CrtTv:
             "Updating display with title `%s`, artist `%s`, artwork `%s`",
             self.title,
             self.artist,
-            str(self.artwork_image),
+            self.artwork_image,
         )
 
         self._artwork_photoimage = PhotoImage(
@@ -314,7 +315,7 @@ class CrtTv:
 
     @property
     def screen_width(self) -> int:
-        """Get the width of the CRT's screen.
+        """The width of the CRT's screen.
 
         Returns:
             int: the width of the CRT's screen
@@ -323,7 +324,7 @@ class CrtTv:
 
     @property
     def screen_height(self) -> int:
-        """Get the height of the CRT's screen.
+        """The height of the CRT's screen.
 
         Returns:
             int: the height of the CRT's screen
