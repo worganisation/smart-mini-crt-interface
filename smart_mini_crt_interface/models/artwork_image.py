@@ -88,7 +88,7 @@ class ArtworkImage:
 
     @property
     def file_path(self) -> Path:
-        """Returns the fully-qualified path to the artwork image.
+        """The fully-qualified path to the artwork image.
 
         Returns:
             str: artwork image path
