@@ -4,7 +4,7 @@ anyio==4.4.0 ; python_version >= "3.11" and python_version < "4.0" \
 certifi==2024.7.4 ; python_version >= "3.11" and python_version < "4.0" \
     --hash=sha256:5a1e7645bc0ec61a09e26c36f6106dd4cf40c6db3a1fb6352b0244e7fb057c7b \
     --hash=sha256:c198e21b1289c2ab85ee4e67bb4b4ef3ead0892059901a8d5b622f24a1101e90
-charset-normalizer==3.5.3; python_version >= "3.11" and python_version < "4.0" \
+charset-normalizer==3.5.3 ; python_version >= "3.11" and python_version < "4.0" \
     --hash=sha256:00edb7682962c596f774bfa126e6b6f885b7af2319f448d327591c284a482de8 \
     --hash=sha256:01b35bec964b92b89bdf94adf931d2e80a15f1c7b93bf850b4430cca23f7a2a2 \
     --hash=sha256:020cabbb90926b2d8b022a5e057ab349f28844b61f34117323fc08c2971915e3 \
