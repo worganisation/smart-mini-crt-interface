@@ -2,6 +2,39 @@
 
 <!-- version list -->
 
+## v1.1.1 (2026-12-30)
+
+### Chores
+
+- Synced file(s) with worganisation/github-config-files
+  ([#324](https://github.com/worganisation/smart-mini-crt-interface/pull/324),
+  [`2a89ef0`](https://github.com/worganisation/smart-mini-crt-interface/commit/2a89ef0148770517146da8eda2602ded6f016986))
+
+- **deps**: Update dependency idna to v3.21
+  ([#326](https://github.com/worganisation/smart-mini-crt-interface/pull/326),
+  [`fc85652`](https://github.com/worganisation/smart-mini-crt-interface/commit/fc856527f21dfb73e7ea5eebf57e43324e9ba4f4))
+
+- **deps**: Update dependency idna to v3.22
+  ([#327](https://github.com/worganisation/smart-mini-crt-interface/pull/327),
+  [`a101154`](https://github.com/worganisation/smart-mini-crt-interface/commit/a101154636b1b08db1a93325fe677501a5aee5f0))
+
+- **deps**: Update dependency prek to v0.6.1
+  ([#325](https://github.com/worganisation/smart-mini-crt-interface/pull/325),
+  [`9b289b4`](https://github.com/worganisation/smart-mini-crt-interface/commit/9b289b4a97ec678a8cb7dc05c4279092d7691393))
+
+- **deps**: Update dependency urllib3 to v2.8.1
+  ([#328](https://github.com/worganisation/smart-mini-crt-interface/pull/328),
+  [`15d4b4e`](https://github.com/worganisation/smart-mini-crt-interface/commit/15d4b4e5dee1563b0331db1167a2b24b39e0df3b))
+
+- **deps**: Update github actions
+  ([#330](https://github.com/worganisation/smart-mini-crt-interface/pull/330),
+  [`37390b4`](https://github.com/worganisation/smart-mini-crt-interface/commit/37390b47dfd7c84bd4a0301ae6f76c054f8d9f07))
+
+- **deps**: Update sonarsource/sonarqube-scan-action action to v9
+  ([#329](https://github.com/worganisation/smart-mini-crt-interface/pull/329),
+  [`92aa9b4`](https://github.com/worganisation/smart-mini-crt-interface/commit/92aa9b4175a0b55abfd0696eb9ffbcb87ca09cf5))
+
+
 ## v1.1.0 (2026-12-03)
 
 ### Bug Fixes
